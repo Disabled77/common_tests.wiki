@@ -4,5 +4,9 @@
 * <a href="#create_test_instruction">Create test instruction</a>
 
 <a name="code_style"></a>
+* camel case for variable - hashTable
+* underscore for function - get_hash_table
+* function definition opens in the same lane - get_hash_table() {
+
 
 <a name="create_test_instruction"></a>
